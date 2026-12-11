@@ -90,7 +90,7 @@ function renderHistory(page) {
   byId("history-body").innerHTML = page.sessions.map((session) => `
     <tr>
       <td>${escapeText(session.agent_id)}</td>
-      <td><span class="result ${session.final_state}">${escapeText(session.final_state)}</span></td>
+      <td><span class="result ${escapeAttribute(session.final_state)}">${escapeText(session.final_state)}</span></td>
       <td>${new Date(session.started_at_ms).toLocaleString()}</td>
       <td>${formatDuration(session.duration_ms)}</td>
       <td>${session.peak_cpu_percent === null ? "Unavailable" : `${session.peak_cpu_percent.toFixed(1)}%`}</td>
