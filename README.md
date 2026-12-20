@@ -1,5 +1,7 @@
 # SaveMyTerminal
 
+**Project page:** https://savemyterminal-ai.sudarshantechlabs.com
+
 [![crates.io](https://img.shields.io/crates/v/savemyterminal?logo=rust)](https://crates.io/crates/savemyterminal)
 [![Downloads](https://img.shields.io/crates/d/savemyterminal?logo=rust)](https://crates.io/crates/savemyterminal)
 ![Rust](https://img.shields.io/badge/Rust-1.95+-CE412B?logo=rust&logoColor=white)
